@@ -1,0 +1,171 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+.exercicio {
+    margin-bottom: 40px;
+    border: 1px solid #ccc;
+    padding: 20px;
+}
+.exercicio h2 {
+    margin-bottom: 10px;
+}
+
+/* Exercício 1: Layout em Flex */
+.ex1-container {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+.ex1-caixa {
+    width: 30%;
+    height: 100px;
+    background-color: lightblue;
+    border: 1px solid #000;
+}
+@media (max-width: 600px) {
+    .ex1-container {
+        flex-direction: column;
+    }
+    .ex1-caixa {
+        width: 100%;
+    }
+}
+
+/* Exercício 2: Header Responsivo */
+.ex2-header {
+    background-color: blue;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+@media (max-width: 600px) {
+    .ex2-header {
+        background-color: green;
+    }
+}
+
+/* Exercício 3: Texto Responsivo */
+.ex3-texto {
+    font-size: 24px;
+    color: #333;
+}
+@media (max-width: 600px) {
+    .ex3-texto {
+        font-size: 16px;
+    }
+}
+
+/* Exercício 4: Menu Adaptável */
+.ex4-menu ul {
+    list-style: none;
+}
+.ex4-menu li {
+    display: inline;
+    margin-right: 20px;
+}
+.ex4-menu a {
+    text-decoration: none;
+    color: #333;
+    padding: 10px;
+    background-color: lightgray;
+}
+@media (max-width: 768px) {
+    .ex4-menu li {
+        display: block;
+        margin-bottom: 10px;
+    }
+}
+
+/* Exercício 5: Largura Responsiva */
+.ex5-div {
+    width: 50%;
+    height: 100px;
+    background-color: lightcoral;
+    margin: 0 auto;
+}
+@media (max-width: 600px) {
+    .ex5-div {
+        width: 100%;
+    }
+}
+
+/* Exercício 6: Grid Responsivo */
+.ex6-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+.ex6-card {
+    height: 100px;
+    background-color: lightgreen;
+    border: 1px solid #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+@media (max-width: 600px) {
+    .ex6-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Exercício 7: Ocultar Elementos */
+.ex7-imagem {
+    width: 200px;
+    height: 200px;
+    background-color: lightyellow;
+    border: 1px solid #000;
+    display: block;
+}
+@media (max-width: 600px) {
+    .ex7-imagem {
+        display: none;
+    }
+}
+
+/* Exercício 8: Botão Responsivo */
+.ex8-botao {
+    padding: 20px 40px;
+    background-color: lightblue;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+}
+@media (max-width: 600px) {
+    .ex8-botao {
+        padding: 10px 20px;
+        font-size: 14px;
+    }
+}
+
+/* Exercício 9: Flex Direction */
+.ex9-container {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+.ex9-item {
+    width: 200px;
+    height: 100px;
+    background-color: lightpink;
+    border: 1px solid #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+@media (max-width: 600px) {
+    .ex9-container {
+        flex-direction: column;
+    }
+    .ex9-item {
+        width: 100%;
+    }
+}
